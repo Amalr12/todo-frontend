@@ -1,0 +1,22 @@
+* {
+    margin: 0px;
+}
+
+.hero-section {
+    background-image: url("https://cdn.dribbble.com/userupload/13624455/file/still-18c2554c70e71dc71b9619bb19387f4d.gif");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.btn {
+    background-color: rgb(2, 36, 44);
+    color: white;
+    font-weight: 600;
+}
